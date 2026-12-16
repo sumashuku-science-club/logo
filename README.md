@@ -2,11 +2,11 @@
 
 須磨学園夙川中学校・高等学校 理科研究部のロゴです。理科研究部は、分野を問わず理科にかかわることを探求する部です。
 
-<img src="logo/logo-with-name.svg" alt="須磨学園夙川中学校・高等学校 理科研究部" height="96">
+<picture><source media="(prefers-color-scheme: dark)" srcset="logo/white/logo-with-name.svg"><img src="logo/logo-with-name.svg" alt="須磨学園夙川中学校・高等学校 理科研究部" height="96"></picture>
 
 ## ロゴについて
 
-<img src="logo/logo-mark.svg" alt="理科研究部のロゴ" width="120" align="right">
+<picture><source media="(prefers-color-scheme: dark)" srcset="logo/white/logo-mark.svg"><img src="logo/logo-mark.svg" alt="理科研究部のロゴ" width="120" align="right"></picture>
 
 一つの形の中に、理科のいろいろな分野を重ねています。
 
