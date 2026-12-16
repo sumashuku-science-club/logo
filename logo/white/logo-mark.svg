@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 148 148" width="148" height="148">
+  <!-- 理科研究部ロゴ 清書: マークのみ(外枠 7・ねじの線 4・傾き -10°) -->
+<g transform="translate(-26,-26)"><defs><clipPath id="hole"><ellipse cx="100" cy="100" rx="40.5" ry="34.61"/></clipPath></defs>
+  <g fill="none" stroke="#ffffff" stroke-linecap="round">
+    <g clip-path="url(#hole)">
+      <g transform="rotate(-10 100 115)">
+        <path d="M56,115 A44,38.11 0 0 1 144,115" fill="none" stroke-width="4"/>
+        <path d="M56,115 A44,38.11 0 0 1 144,115 A44,34.91 0 0 0 56,115 Z" fill="#ffffff" stroke="none"/>
+      </g>
+      <g transform="rotate(-10 100 128)">
+        <path d="M56,128 A44,38.11 0 0 1 144,128" fill="none" stroke-width="4"/>
+        <path d="M56,128 A44,38.11 0 0 1 144,128 A44,34.91 0 0 0 56,128 Z" fill="#ffffff" stroke="none"/>
+      </g>
+      <g transform="rotate(-10 100 140)">
+        <path d="M56,140 A44,38.11 0 0 1 144,140" fill="none" stroke-width="4"/>
+        <path d="M56,140 A44,38.11 0 0 1 144,140 A44,34.91 0 0 0 56,140 Z" fill="#ffffff" stroke="none"/>
+      </g>
+    </g>
+    <g stroke-width="7" stroke-linejoin="round">
+      <polygon points="100,30.72 169.28,65.36 169.28,134.64 100,169.28 30.72,134.64 30.72,65.36"/>
+      <ellipse cx="100" cy="100" rx="44" ry="38.11"/>
+    </g>
+  </g></g>
+</svg>
